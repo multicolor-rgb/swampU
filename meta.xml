@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Źródło metadanych aplikacji SwampU.
+  wuhbtool 1.3.4 nie przyjmuje pliku meta.xml — Makefile przekazuje te same
+  wartości przez --name / --short-name / --author / --icon / --tv-image / --drc-image.
+-->
+<application>
+  <name>SwampU</name>
+  <short_name>SwampU</short_name>
+  <author>SwampU Homebrew</author>
+  <icon>assets/icon.png</icon>
+  <tv_splash>assets/tv-splash.png</tv_splash>
+  <drc_splash>assets/drc-splash.png</drc_splash>
+  <content>content</content>
+</application>
